@@ -1,0 +1,7 @@
+sources:
+  - name: jaffle_shop
+    database: dbt_learning
+    schema: jaffle_shop
+    tables:
+      - name: customers
+      - name: orders
