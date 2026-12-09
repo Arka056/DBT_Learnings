@@ -6,10 +6,22 @@ sources:
     tables:
       - name: customers
         description: Raw Customer data
+        columns:
+          - name: id
+            description: primary key
+            data_tests:
+              - unique
+              - not_null
         config: 
           freshness: null
       - name: orders
         description: Raw Order data
+        columns:
+          - name: id
+            description: primary key
+            data_tests:
+              - unique
+              - not_null
         config:
           loaded_at_field: _etl_loaded_at
           freshness: 
