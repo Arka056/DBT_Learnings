@@ -2,11 +2,14 @@ sources:
   - name: jaffle_shop
     database: dbt_learning
     schema: jaffle_shop
+    description: A clone of a SQL Application database.
     tables:
       - name: customers
+        description: Raw Customer data
         config: 
           freshness: null
       - name: orders
+        description: Raw Order data
         config:
           loaded_at_field: _etl_loaded_at
           freshness: 
