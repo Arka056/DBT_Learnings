@@ -1,5 +1,5 @@
 models:
-  - name: stg_jaffle_shop__customers
+  - name: stg_jaffle_shop_customers
     description: The grain of this table is one unique customer per row 
     columns:
       - name: customer_id
@@ -30,5 +30,5 @@ models:
         data_tests:
           - relationships:
               arguments:
-                to: ref('stg_jaffle_shop__customers')
+                to: ref('stg_jaffle_shop_customers')
                 field: customer_id
